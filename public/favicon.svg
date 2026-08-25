@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Apollo Chimney and Fireplace">
+  <rect width="64" height="64" fill="#1A1A1A"/>
+  <path d="M18 46 V22 L32 12 L46 22 V46 Z" fill="none" stroke="#D4AF37" stroke-width="2.5"/>
+  <path d="M32 46 V28" stroke="#C5832B" stroke-width="2"/>
+  <circle cx="32" cy="38" r="3" fill="#D4AF37"/>
+</svg>
